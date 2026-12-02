@@ -1,0 +1,159 @@
+This Json is not used yet: It's a protorype for the new Bard's Songs
+{
+    "allegro": {
+        "name": "Allegro",
+        "description": "+1 LL",
+        "stats": [
+            {
+                "LL": 1
+            }
+        ]
+    },
+    "allemanda": {
+        "name": "Allemanda",
+        "description": "+1 LD",
+        "stats": [
+            {
+                "LD": 1
+            }
+        ]
+    },
+    "aria": {
+        "name": "Aria",
+        "description": "+5 MCR",
+        "stats": [
+            {
+                "Mod_Cura_In": 0.05
+            }
+        ]
+    },
+    "canone": {
+        "name": "Canone",
+        "description": "+5 MCG",
+        "stats": [
+            {
+                "Mod_Cura_Out": 0.05
+            }
+        ]
+    },
+    "cantabile": {
+        "name": "Cantabile",
+        "description": "+10 Crit",
+        "stats": [
+            {
+                "Crit": 10
+            }
+        ]
+    },
+    "contrappunto": {
+        "name": "Contrappunto",
+        "description": "+1 LA",
+        "stats": [
+            {
+                "LA": 1
+            }
+        ]
+    },
+    "fuga": {
+        "name": "Fuga",
+        "description": "+18 VA",
+        "stats": [
+            {
+                "VA": 18
+            }
+        ]
+    },
+    "gagliarda": {
+        "name": "Gagliarda",
+        "description": "+1 CD",
+        "stats": [
+            {
+                "CD": 1
+            }
+        ]
+    },
+    "gavotta": {
+        "name": "Gavotta",
+        "description": "+6 Schivare",
+        "stats": [
+            {
+                "Schivare": 6
+            }
+        ]
+    },
+    "lamento": {
+        "name": "Lamento",
+        "description": "+1 TS",
+        "stats": [
+            {
+                "TS_Rif": 1,
+                "TS_Tem": 1,
+                "TS_Vol": 1
+            }
+        ]
+    },
+    "patetico": {
+        "name": "Patetico",
+        "description": "-5 MDR",
+        "stats": [
+            {
+                "Mod_Danno_In": -0.05
+            }
+        ]
+    },
+    "pizzicato": {
+        "name": "Pizzicato",
+        "description": "+10 PCrit",
+        "stats": [
+            {
+                "PCrit": 10
+            }
+        ]
+    },
+    "preludio": {
+        "name": "Preludio",
+        "description": "+4 Elusione",
+        "stats": [
+            {
+                "Elusione": 4
+            }
+        ]
+    },
+    "sarabanda": {
+        "name": "Sarabanda",
+        "description": "+5 Crit e PCrit",
+        "stats": [
+            {
+                "Crit": 5,
+                "PCrit": 5
+            }
+        ]
+    },
+    "scherzo": {
+        "name": "Scherzo",
+        "description": "+9 Parare",
+        "stats": [
+            {
+                "Parare": 9
+            }
+        ]
+    },
+    "tetico": {
+        "name": "Tetico",
+        "description": "-4 Mancare",
+        "stats": [
+            {
+                "Mancare": -4
+            }
+        ]
+    },
+    "toccata": {
+        "name": "Toccata",
+        "description": "+5 MDI",
+        "stats": [
+            {
+                "Mod_Danno_Out": 0.05
+            }
+        ]
+    }
+}
