@@ -10,7 +10,7 @@
 [h: switchToken(source)]
 [h: oArma = getArma(source,armaDU)]
 [h: iALL = getArmaStat(oArma,"LL")]
-[h: iReturn = value + LL_Base + 2 + floor(Livello*8/29) + iALL]
+[h: iReturn = value + LL_Base + 2 + floor(Livello*8/30) + iALL]
 [h: iReturn = iReturn + getStatModifier(source,"LL")]
 
 [h: macro.return = iReturn]
