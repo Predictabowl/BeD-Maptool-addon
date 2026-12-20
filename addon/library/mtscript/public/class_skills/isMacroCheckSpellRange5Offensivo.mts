@@ -1,7 +1,8 @@
 [h: source = json.get(macro.args,0)]
 [h: spellName = json.get(macro.args,1)]
 
-[h: ibOffensivo = isPotereOffensivo(spellName)]
+[h: bOffensivo = isPotereOffensivo(spellName)]
+[h, if(bOffensivo == 0): return(0,0)]
 
 [h: iRange = fetchSpellProp(spellName,"raggio")]
 
