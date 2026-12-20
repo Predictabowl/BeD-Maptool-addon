@@ -14,6 +14,7 @@
 [h, macro(buildClassSkillMacroName("ManoSpettrale","calcBonus")): source]
 [h: iBonus = macro.return]
 [h: addSpellMod(source,"class_skills/isMacroCheckSpellRange5@lib:it.aldinucci.piero.bed.maptool.ruleset","spellRange",iBonus)]
+[h: addSpellMod(source,"class_skills/isMacroCheckSpellRange5Offensivo@this","spellRange",iBonus)]
 
 [macro("powers/modAnime@lib:it.aldinucci.piero.bed.maptool.ruleset"): json.append(source,-1)]
 [sMsg = strformat("%+d Raggio bonus con incantesimi a raggio 5 o inferiore",iBonus)]
