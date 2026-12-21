@@ -717,8 +717,7 @@
         "descrizione": [
             "Attivare questa abilità consuma un Frammento d’Anima.",
             "Il personaggio può proiettare un mano spettrale tramite la quale lanciare i propri incantesimi per estenderne il raggio d’azione.",
-            "Fin quando l’abilità è attiva tutti gli incantesimi lanciati dal personaggio che hanno un raggio d’azione pari a 5 o inferiore ottengono un incremento del loro raggio d’azione",
-            "L’incremento è pari a +%s per gli incantesimi di tipo Offensivo, e +%s per tutti gli altri.",
+            "Fin quando l’abilità è attiva tutti gli incantesimi lanciati dal personaggio che hanno un raggio d’azione pari a 5 o inferiore ottengono un incremento del loro raggio d’azione. L’incremento è pari a +%s per gli incantesimi di tipo Offensivo, e +%s per tutti gli altri.",
             "Gli incantesimi a raggio Tocco vengono estesi, ma questo non ne cambia le proprietà e caratteristiche.",
             "Non ha effetto con incantesimi a raggio 0."
         ],
